@@ -1,0 +1,345 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #e9e9e9;
+  min-height: 100vh; 
+  display: flex;
+  flex-direction: column; 
+}
+
+
+#contenedor_mayor {
+  width: 1440px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: #cfceca;
+}
+
+p, h1 {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-atelier {
+  width: 100%;
+  height: 90px;
+  background-color: #200808;
+  padding: 0 60px;
+  color: #d3ce8d;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-size: 18px;
+  line-height: 1;
+}
+
+.navbar-logo {
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo a {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.navbar-logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.navbar-centro {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.navbar-centro h1 {
+  font-family: "IvyMode", "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+  margin-top: 2px;
+  color: #d3ce8d;
+}
+
+.navbar-centro p {
+  font-family: "IvyMode", "Times New Roman", serif;
+  font-size: 16px;
+  font-style: italic;
+  margin-top: 9px;
+  color: #d3ce8d;
+}
+
+
+.navbar-link {
+  font-family: "IvyMode", "Times New Roman", serif;
+  font-size: 16px;
+  color: #d3ce8d;
+  text-decoration: none;
+}
+
+.navbar-link:hover {
+  color: #f0df93;
+}
+
+#obra {
+  position: relative;
+  background-color: #022342;
+  padding: 100px 60px 10px;
+  overflow: hidden;
+  color: #fff;
+  background-image: url("./imagen/fondo-estrellas-03.png");
+  background-size: 1500px;
+  background-position: bottom;
+  background-repeat: no-repeat;
+}
+
+.obra-contenido {
+  position: relative;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+#obra h4 {
+  color: #c96e00;
+  letter-spacing: 2px;
+  font-size: 20px;
+  font-family: ivymode, sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+#obra h2 {
+  font-style: italic;
+  color: #c9c065;
+  margin: 10px 0 20px;
+  font-family: ivymode, sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.linea {
+  width: 80px;
+  height: 2px;
+  background-color: #4da6c4;
+  margin: 20px auto;
+}
+
+.obra-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-top: 40px;
+  text-align: left;
+}
+
+.obra-img img {
+  width: 500px;
+  border: 6px solid #e6d28f;
+}
+
+.obra-texto {
+  max-width: 500px;
+}
+
+.obra-texto p {
+  color: #dcdcdc;
+  font-size: 20px;
+  text-align: justify;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+}
+
+.obra-texto strong {
+  font-weight: 600;
+}
+
+#p5 {
+  position: relative;
+  background-color: #e8e3dc;
+  padding: 120px 60px 50px;
+  overflow: hidden;
+}
+
+#p5::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 100%;
+  height: 120px;
+
+  background-image: url("./imagen/curva\ azul.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+
+  z-index: 2;
+}
+
+.titulo-obra {
+  font-family: ivymode, sans-serif;
+  font-weight: 300;
+  font-style: italic;
+  color: #012853;
+  margin-bottom: 20px;
+}
+
+.texto-propuesta {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  text-align: justify;
+}
+
+.texto-propuesta strong {
+  font-weight: 600;
+}
+
+#canvas-container {
+  width: 100%;   
+}
+
+main {
+  flex-grow: 1; 
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  background-color: #220;
+}
+
+#equipo {
+  position: relative;
+  background-color: #022342;
+  padding: 130px 60px 50px;
+  overflow: hidden;
+  color: white;
+  background-image: url("./imagen/fondo-estrellas-02.png");
+  background-size: 1500px;
+  background-position: bottom;
+  background-repeat: no-repeat;
+}
+
+#equipo::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 100%;
+  height: 120px;
+
+  background-image: url("./imagen/curva-beige.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+
+  z-index: 2;
+}
+
+.equipo-contenido {
+  position: relative;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+#equipo h4 {
+  color: #c96e00;
+  letter-spacing: 2px;
+  font-size: 20px;
+  font-family: ivymode, sans-serif;
+  font-weight: 200;
+}
+
+#equipo h2 {
+  font-family: ivymode, sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #c9c065;
+  margin-bottom: 60px;
+}
+
+.equipo-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.equipo-card {
+  width: 260px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #0b2f52;
+}
+
+.equipo-foto {
+  height: 260px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.equipo-info {
+  background-color: #071f36;
+  padding: 15px;
+  text-align: left;
+}
+
+
+.equipo-info h3 {
+  font-family: ivymode, sans-serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #d4c86a;
+  margin: 0;
+}
+
+.equipo-info p {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  color: #4da6c4;
+  margin-top: 5px;
+}
+
+.footer-atelier {
+  text-align: center;
+  padding: 20px 0 20px;
+  font-family: ivymode, sans-serif;
+  font-style: italic;
+  font-weight: 1;
+  font-size: 15px;
+  color: white;
+  letter-spacing: 1px;
+  background-color: #022342;
+}
+
+@media (max-width: 900px) {
+  .obra-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .obra-img img {
+    width: 100%;
+  }
+}
